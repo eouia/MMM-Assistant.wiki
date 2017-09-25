@@ -165,16 +165,17 @@ It takes somewhat long time.
 },
 
 ```
-> available languageCodes for STT : See https://cloud.google.com/speech/docs/languages
+> available languageCodes for STT (command recognition) : See https://cloud.google.com/speech/docs/languages
 
 
-> available languages for speak :  
+> available languages for speak (response by voice) :  
     `en-US`   English, 
     `en-GB`   Great Britain, 
     `de-DE`   German, 
     `es-ES`   Spanish, 
     `fr-FR`   French, 
-    `it-IT`   Italian
+    `it-IT`   Italian. 
+
 > Other language supports are not yet. (I cannot find any easy way for implements. I hope someone to help me.) 
 
 ## Usage
