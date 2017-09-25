@@ -66,7 +66,7 @@ node google-auth.js
 - Press `ENABLE`. 
 - Select `Create Credentials` and `Service Account Key`. (It's obvious to be able to use `secret.json` again. For safe, I'll create another key file for Google Cloud Speech)
 - Set the details (anything for `service account name`, `Project>Owner` for Role, anything for `service account id`, `JSON` for `key type`. After set, you can download your key file.
-- It would be used as `config.stt.auth.keyFileName`
+- It will be used in `config.stt.auth`
 
 - **Tip** : You can obtain keyfiles more than one if you can make another account. It could be helpful for saving money. (Google Speech API is very cheap, but not free. It allows you 60 minutes for free per month. But every recognition request is considered as minimum 15 seconds. So exactly 240 requests would be available for free. Additional request will be charged $0.006 per request. Anyway, if you create an account at the first time, about $300 for 1 year will be given freely.)
 
