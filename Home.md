@@ -58,7 +58,7 @@ By default, `smart_mirror.umdl` and `snowboy.umdl` universal models(`.umdl`)are 
 Go to https://snowboy.kitt.ai/ and get `.pmdl` for your voice.
 
 ### Step 4. Post Installation
-```
+```sh
 cd <Your MagicMirror Direcotry>/modules/MMM-Assistant
 npm install --save-dev electron-rebuild && ./node_modules/.bin/electron-rebuild --pre-gyp-fix
 ```
@@ -67,7 +67,7 @@ It takes somewhat long time.
 ## Configuration
 
 ### Simple version
-```
+```javascript
 {
   module: 'MMM-Assistant',
   position: 'bottom_left',
@@ -85,15 +85,15 @@ It takes somewhat long time.
 ```
 
 ### Full version & default values
-```
+```javascript
 {
   module: 'MMM-Assistant',
   position: 'bottom_left',
   config: {
     assistant: {
       auth: {
-        keyFilePath: "secret.json",
-        savedTokensPath: "resources/tokens.js"
+        keyFilePath: "secret.json", //When you want to change the location of this file, set this.
+        savedTokensPath: "resources/tokens.js" //When you want to change the location of this file, set this.
       },
       audio: {
         encodingIn: "LINEAR16", //Ignore this. I think you don't need to change this.
