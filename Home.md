@@ -189,4 +189,4 @@ If you have some difficulty to pronounce something, you can use `alias`.
 For other languages, I need your help. 
 
 See the real usage.
-[Usage]((http://img.youtube.com/vi/RMlNQksWZxo/0.jpg))(https://www.youtube.com/watch?v=RMlNQksWZxo)
+[![Usage](http://img.youtube.com/vi/RMlNQksWZxo/0.jpg)](https://www.youtube.com/watch?v=RMlNQksWZxo)
