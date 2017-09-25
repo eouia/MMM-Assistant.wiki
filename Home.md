@@ -72,9 +72,16 @@ It takes somewhat long time.
   module: 'MMM-Assistant',
   position: 'bottom_left',
   config: {
-  
+    stt: {
+      auth: [
+        {
+          projectId:'<your projectId>', //REQUIRED
+          keyFilename: '<your project key file location>' //REQUIRED
+        },
+      ]
+    }
   }
-}
+},
 ```
 
 ### Full version & default values
