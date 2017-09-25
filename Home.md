@@ -32,8 +32,6 @@ git clone https://github.com/eouia/MMM-Assistant
 cd MMM-Assistant
 npm install
 ```
-It takes somewhat long time.
-
 
 ### Step 3. Requirements.
 #### 3-1) Auth for Google Assistant & Cloud Speech
@@ -51,6 +49,7 @@ It will try to open the browser for getting some credential keystring. copy and 
 After that, you can test Google-Assistant on terminal.
 
 Now, you can find `token.js` under `resources` directory. Keep it safely.
+
 **Important** Step 3-1) SHOULD be done before **Step 4.**
 
 #### 3-2) `.pmdl` for snowboy hotword detection.
@@ -66,7 +65,83 @@ npm install --save-dev electron-rebuild && ./node_modules/.bin/electron-rebuild 
 It takes somewhat long time.
 
 ## Configuration
-...
 
+### Simple version
+```
+{
+  module: 'MMM-Assistant',
+  position: 'bottom_left',
+  config: {
+  
+  }
+}
+```
 
-[[temp_note]]
+### Full version & default values
+```
+{
+  module: 'MMM-Assistant',
+  position: 'bottom_left',
+  config: {
+    assistant: {
+      auth: {
+        keyFilePath: "secret.json",
+        savedTokensPath: "resources/tokens.js"
+      },
+      audio: {
+        encodingIn: "LINEAR16", //Ignore this. I think you don't need to change this.
+        sampleRateOut: 16000 //Ignore this. I think you don't need to change this.
+      }
+    },
+    snowboy: {
+      models: [
+        {
+          file: "resources/smart_mirror.umdl",
+          sensitivity: 0.5,
+          hotwords : "MIRROR" //One of models should be "MIRROR"
+        },
+        {
+          file: "resources/snowboy.umdl",
+          sensitivity: 0.5,
+          hotwords : "ASSISTANT" //One of models should be "ASSISTANT"
+        }
+      ]
+    },
+    record: {
+      threshold: 0, //Ignore this. I think you don't need to change this.
+      verbose:false, //true for checking recording status.
+      recordProgram: 'arecord', //You can use 'rec', 'sox'. But I recommend use 'arecord'.
+      silence: 2.0 //Ignore this. I think you don't need to change this.
+    },
+    stt: {
+      auth: [{
+        projectId: '<your google Project ID>', //ProjectId from Google Console
+        keyFilename: '<your google Project Key File>'
+      }], //You can use multi accounts for saving money.
+      request: {
+        encoding: 'LINEAR16', //Ignore this. I think you don't need to change this.
+        sampleRateHertz: 16000, //Ignore this. I think you don't need to change this.
+        languageCode: 'en-US' //See https://cloud.google.com/speech/docs/languages
+      },
+    },
+    speak: {
+      useAlert: true, //If you want to show the text of speech, set this true. But It could be ignored by command of modules directly.
+      language: 'en-US', //If you want to set the default language of speech of command result, set this.
+    },
+    alias: [
+      {
+        "help :command" : ["teach me :command", "what is :command"]
+      }
+    ] // You can use aliases for difficult pronunciation or easy using.
+  }
+},
+
+```
+> available languageCodes for STT : See https://cloud.google.com/speech/docs/languages
+> available languages for speak :  
+    en-US   English, 
+    en-GB   Great Britain, 
+    de-DE   German, 
+    es-ES   Spanish, 
+    fr-FR   French, 
+    it-IT   Italian 
