@@ -142,7 +142,7 @@ getCommands: function(commander) {
 },
 ```
 You can use variable to catch arguments. Matched values would be result of `RegExp.exec()`.
-- `turn radio` : `handler.args.status == null`
+- `turn radio` : will not be activated
 - `turn radio blah blah blah` : `handler.args.status == 'blah blah blah'`
 
 You can define pattern for arguments.
@@ -154,7 +154,7 @@ getCommands: function(commander) {
   })
 },
 ```
-In this case, `turn radio` or `turn radio blah blah` will not execute `command_turnRadio`. `turn radio on` or `turn radio off` will.
+In this case, `turn radio` or `turn radio blah blah` will not be activated. `turn radio on` or `turn radio off` will.
 
 # 4-1. In `notification`
 If you use `notificationReceived` instead of `callback`, only `handler.args` will be carried to `.notificationReceived()` as `payload`. `handler` itself is not carried. In this case, you cannot `react` because `handler` is not carried.
