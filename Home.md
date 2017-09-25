@@ -83,7 +83,7 @@ Go to https://snowboy.kitt.ai/ and get `.pmdl` for your voice.
 cd <Your MagicMirror Direcotry>/modules/MMM-Assistant
 npm install --save-dev electron-rebuild && ./node_modules/.bin/electron-rebuild --pre-gyp-fix
 ```
-It takes somewhat long time.
+It takes somewhat very long time(around 10~30 minutes).
 
 ## Configuration
 
