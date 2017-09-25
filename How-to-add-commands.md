@@ -154,7 +154,9 @@ getCommands: function(commander) {
   })
 },
 ```
-In this case, `turn radio` or `turn radio blah blah` will not be activated. `turn radio on` or `turn radio off` will.
+In this case, `turn radio` or `turn radio blah blah` will not be activated. `turn radio on` or `turn radio off` will. (`handler.args.status = 'on' or 'off'`)
+
+The pattern could be RegExp or RegExp-like-String or just String. `()` could be used.
 
 # 4-1. In `notification`
 If you use `notificationReceived` instead of `callback`, only `handler.args` will be carried to `.notificationReceived()` as `payload`. `handler` itself is not carried. In this case, you cannot `react` because `handler` is not carried.
