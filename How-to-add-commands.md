@@ -229,4 +229,4 @@ getCommands: function(commander) {
 ```
 
 # 7. Warning
-This module is not made for speech. Speech is just response of your voice command. It is not good to use this module as voice output method.
+Speech is just response of your voice command. It is not good to use this module as voice output method instead of response of user command.
