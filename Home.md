@@ -191,3 +191,8 @@ For other languages, I need your help.
 See the real usage. Click below image for watching youtube clip.
 
 [![Usage](http://img.youtube.com/vi/RMlNQksWZxo/0.jpg)](https://www.youtube.com/watch?v=RMlNQksWZxo)
+
+## TODO (maybe...)
+- Add 'Alexa' as new assistant mode.
+- Add other recognition(STT) engine. (Jasper or any other thing)
+- Add other speak module (Google-translate or espeak)
