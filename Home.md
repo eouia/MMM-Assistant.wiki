@@ -148,9 +148,10 @@ It takes somewhat long time.
 
 
 > available languages for speak :  
-    en-US   English, 
-    en-GB   Great Britain, 
-    de-DE   German, 
-    es-ES   Spanish, 
-    fr-FR   French, 
-    it-IT   Italian 
+    `en-US`   English, 
+    `en-GB`   Great Britain, 
+    `de-DE`   German, 
+    `es-ES`   Spanish, 
+    `fr-FR`   French, 
+    `it-IT`   Italian
+> Other language supports are not yet. (I cannot find any easy way for implements. I hope someone to help me.)  
