@@ -68,6 +68,8 @@ node google-auth.js
 - Set the details (anything for `service account name`, `Project>Owner` for Role, anything for `service account id`, `JSON` for `key type`. After set, you can download your key file.
 - It would be used as `config.stt.auth.keyFileName`
 
+- **Tip** : You can obtain keyfiles more than one if you can make another account. It could be helpful for saving money. (Google Speech API is very cheap, but not free. It allows you 60 minutes for free per month. But every recognition request is considered as minimum 15 seconds. So exactly 240 requests would be available for free. Additional request will be charged $0.006 per request. Anyway, if you create an account at the first time, about $300 for 1 year will be given freely.)
+
 
 **Important** Step 3-1) SHOULD be done before **Step 4.**
 
@@ -180,6 +182,10 @@ When this module is readied for listening to your voice, `ding.wav` will be play
 You can say `smart mirror` or `snowboy` as wakeup hotwords. (unless you customize your own .pmdl in configuration)
 
 When hotword is detected, `dong.wav` will be played. Now you can converse with Google-Assistant('snowboy') or command to MagicMirror('smart mirror')
+
+If you have some difficulty to pronounce something, you can use `alias`.
+
+For other languages, I need your help. 
 
 See the real usage.
 https://www.youtube.com/watch?v=RMlNQksWZxo
