@@ -188,6 +188,10 @@ If you have some difficulty to pronounce something, you can use `alias`.
 
 For other languages, I need your help. 
 
+### Currently available commands.
+Say 'list all commands'. (Available commands depend on which modules you installed.)
+
+
 See the real usage. Click below image for watching youtube clip.
 
 [![Usage](http://img.youtube.com/vi/RMlNQksWZxo/0.jpg)](https://www.youtube.com/watch?v=RMlNQksWZxo)
