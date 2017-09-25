@@ -16,7 +16,7 @@ all required node modules are described in `package.json` but you might need som
 ```sh
 sudo apt-get update 
 sudo apt-get upgrade 
-sudo apt-get install libmagic-dev libatlas-base-dev espeak libasound2-dev sox libsox-fmt-all
+sudo apt-get install libmagic-dev libatlas-base-dev libasound2-dev sox libsox-fmt-all libttspico-utils
 ```
 I think, for RPI and ATB, this is enough. But for other platform or in some cases, you may need additional reqs.
 In that case, See below links;
