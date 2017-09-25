@@ -192,7 +192,7 @@ AssistantHandler = {
 Details of `message` object:
 ```javascript
 message = {
-  text : string, // whole text of message including command and arguments (e.g. '/tvon blah blah blah')
+  text : string, // whole text of voice commands.
 }
 ```
 
