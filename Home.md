@@ -173,4 +173,13 @@ It takes somewhat long time.
     `es-ES`   Spanish, 
     `fr-FR`   French, 
     `it-IT`   Italian
-> Other language supports are not yet. (I cannot find any easy way for implements. I hope someone to help me.)  
+> Other language supports are not yet. (I cannot find any easy way for implements. I hope someone to help me.) 
+
+## Usage
+When this module is readied for listening to your voice, `ding.wav` will be played.
+You can say `smart mirror` or `snowboy` as wakeup hotwords. (unless you customize your own .pmdl in configuration)
+
+When hotword is detected, `dong.wav` will be played. Now you can converse with Google-Assistant('snowboy') or command to MagicMirror('smart mirror')
+
+See the real usage.
+https://www.youtube.com/watch?v=RMlNQksWZxo
