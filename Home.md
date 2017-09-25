@@ -145,6 +145,8 @@ It takes somewhat long time.
 
 ```
 > available languageCodes for STT : See https://cloud.google.com/speech/docs/languages
+
+
 > available languages for speak :  
     en-US   English, 
     en-GB   Great Britain, 
