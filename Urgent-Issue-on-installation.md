@@ -4,7 +4,7 @@ This is urgent issue page for solving problems
 ### no repository, no license warning on Step 2.
 That is not important, just ignore them.
 
-### Cannot find module... (esp. related with `electron`)
+### Cannot find module... (esp. related with `electron` ver 1.7)
 This is caused by difference between versions of electron of MagicMirror and modules.
  
 remove electron of MagicMirror and reinstall with version 1.4.15
