@@ -5,20 +5,27 @@ This is urgent issue page for solving problems
 That is not important, just ignore them.
 
 ### Cannot find module... (esp. related with `electron` ver 1.7)
-This is caused by difference between versions of electron of MagicMirror and modules.
- 
-remove electron of MagicMirror and reinstall with version 1.4.15
-```
-cd ~/MagicMirror/node_modules
-rm -rf electron
-cd ..
-node install electron@1.4.15
-```
+This is caused by a difference between versions of electron of MagicMirror and dependencies.
 
-After that, rebuild Assistant module
+In this case, you should re-install many things manually. (Sorry, This is urgent fix.)
+First, you should copy `resouces/token.js` and your `keyFile.json`(Google cloud speech account key file) to safe area.
+
 ```
-cd ~/MagicMirror/modules/MMM-Assistant
-npm install --save-dev electron-rebuild
+cd ~/MagicMirror/modules
+rm -rf MMM-Assistant
+git clone https://github.com/eouia/MMM-Assistant
+cd MMM-Assistant
+npm install @google-cloud/speech
+npm install --build-from-source google-assistant
+npm install node-aplay
+npm install node-record-lpcm16
+npm install speaker
+npm install snowboy
+npm install electron-rebuild
 ./node_modules/.bin/electron-rebuild --pre-gyp-fix
+cd node_modules/grpc
+npm install --build-from-source
 ```
-It will take long time.
+It will take long time. Then, restore your copied files to the proper position.
+
+There could be many `WARN` and `Errors`. But most of all could be ignored.
