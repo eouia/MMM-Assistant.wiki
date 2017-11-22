@@ -15,7 +15,7 @@ cd ..
 node install electron@1.4.15
 ```
 
-After that, rebuild for Assistant modules
+After that, rebuild Assistant module
 ```
 cd ~/MagicMirror/modules/MMM-Assistant
 npm install --save-dev electron-rebuild
