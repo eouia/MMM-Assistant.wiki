@@ -19,3 +19,27 @@ cat ~/.asoundrc
 amixer
 aplay -l && arecord -l 
 ```
+
+If you are impatient waiting for help, and are using an external USB sound-card 
+for MIC (input) and AUX (output), then try this:
+
+```
+pcm.!default {
+  type asym
+   playback.pcm {
+     type plug
+     slave.pcm "hw:1,0"
+   }
+   capture.pcm {
+     type plug
+     slave.pcm "hw:1,0"
+   }
+}
+
+ctl.!default {
+        type hw
+        card 1
+}
+```
+and make sure to restart the ALSA server with: 
+`sudo /etc/init.d/alsa-utils restart`, or simply reboot. 
