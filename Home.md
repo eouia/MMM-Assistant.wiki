@@ -1,6 +1,8 @@
 # MMM-Assistant
 Voice commander and Google-Assistant integrated for MagicMirror
 
+:warning: **This is Work In Progress**
+
 ## Installation & Dependencies
 1. You SHOULD have a mic and speaker which can be used for recording and playing.
 2. You SHOULD be able to execute below commands on terminal.
@@ -87,6 +89,8 @@ It takes somewhat very long time(around 10~30 minutes).
 
 ## Configuration
 
+:warning: **THIS IS OUTDATED! -- Use the config in README or `config.txt` instead.** :warning:
+
 ### Simple version
 ```javascript
 {
@@ -165,18 +169,20 @@ It takes somewhat very long time(around 10~30 minutes).
 },
 
 ```
-> available languageCodes for STT (command recognition) : See https://cloud.google.com/speech/docs/languages
 
+- available languageCodes for STT (command recognition): See https://cloud.google.com/speech/docs/languages
+- available languages for speak (response by voice):  
 
-> available languages for speak (response by voice) :  
+```
     `en-US`   English, 
     `en-GB`   Great Britain, 
     `de-DE`   German, 
     `es-ES`   Spanish, 
     `fr-FR`   French, 
     `it-IT`   Italian. 
+```
 
-> Other language supports are not yet. (I cannot find any easy way for implements. I hope someone to help me.) 
+- Other language supports are not yet. (I cannot find any easy way for implements. I hope someone to help me.) 
 
 ## Usage
 When this module is readied for listening to your voice, `ding.wav` will be played.
@@ -191,7 +197,6 @@ For other languages, I need your help.
 ### Currently available commands.
 Say 'list all commands'. (Available commands depend on which modules you installed.)
 
-
 See the real usage. Click below image for watching youtube clip.
 
 [![Usage](http://img.youtube.com/vi/RMlNQksWZxo/0.jpg)](https://www.youtube.com/watch?v=RMlNQksWZxo)
@@ -200,3 +205,4 @@ See the real usage. Click below image for watching youtube clip.
 - Add 'Alexa' as new assistant mode.
 - Add other recognition(STT) engine. (Jasper or any other thing)
 - Add other speak module (Google-translate or espeak)
+
