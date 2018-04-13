@@ -54,10 +54,12 @@ Create a project for MagicMirror. Enable `Google Assistant API` and `Google Clou
 - Select Application Type as `other` and give the name. Now you can get oAuth.
 - Download your `client-secret-blahblahXXX.json` and rename it as `secret.json`. Put that file in `MMM-Assistant` directory.
 - Then execute this on your MagicMirror terminal.(not via SSH)
+
 ```sh
-cd <Your MagicMirror Direcotry>/modules/MMM-Assistant
+cd <Your MagicMirror Direcotry>/modules/MMM-Assistant/scripts/
 node google-auth.js
 ```
+
 - It will try to open the browser for getting some credential keystring. copy and paste it where the `google-auth.js` prompts.
 - Now, you can find `token.js` under `resources` directory. Keep it safely.
 
@@ -83,7 +85,7 @@ Go to https://snowboy.kitt.ai/ and get `.pmdl` for your voice.
 ### Step 4. Post Installation
 ```sh
 cd <Your MagicMirror Direcotry>/modules/MMM-Assistant
-npm install --save-dev electron-rebuild && ./node_modules/.bin/electron-rebuild --pre-gyp-fix
+npm install --save-dev electron-rebuild && ./node_modules/.bin/electron-rebuild
 ```
 It takes somewhat very long time(around 10~30 minutes).
 
