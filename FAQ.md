@@ -18,6 +18,22 @@ Just copy your word model file to what is crrently used.
 
 You don't, you simply change the file name. What you need to understand is that these files are `models` for the speech recognition to match. So the only difference is how the model was trained. The `personalized model` as indicated by the **p** in `*.pmdl`, is trained only by you, and by repeating the same word a very few times (often 3). The `universal model`, as indicated by the **u** in `*.umdl`, is trained by several other people, often in the hundreds.
 
+#### Weird Responses from: *Google Assistant*
+
+* *Why does GA respond with: "Give me permission to help you."?*
+
+For example, you test by asking GA a simple question like:  
+**Request**:  *"Snowboy! -- What time is it?"*  
+**Response**: *"Give me permission to help you."*
+
+Because you have to tell the GA what it is allowed to do. So you have to enable at 
+least the following options in your [Activity Controls](https://myactivity.google.com/myactivity):
+
+1. `Web & App Activity` (including all Chrome browsing and activity)
+2. `Device Information`
+3. `Voice & Audio Activity`
+
+
 --- 
 
 #### ALSA configuration
