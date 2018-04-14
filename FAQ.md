@@ -47,8 +47,26 @@ There are (really) only two choices for setting up voice interaction with a Rasp
 
 So this simplifies your ALSA audio setup a whole lot!
 
+Assuming your card is in "slot" 1. Your `~/.asoundrc` should look like this, unless you have made or are using other modifications.
+
 ```bash
-WIP
+pcm.!default {
+  type asym
+   playback.pcm {
+     type plug
+     slave.pcm "hw:1,0"
+   }
+   capture.pcm {
+     type plug
+     slave.pcm "hw:1,0"
+   }
+}
+
+ctl.!default {
+        type hw
+        card 1
+}
+
 ```
 
 ### Installation 
